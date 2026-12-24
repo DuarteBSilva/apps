@@ -39,8 +39,9 @@ Instalar no telemóvel: abrir o endereço acima e
 - **Android (Chrome):** menu ⋮ → *Instalar app* / *Adicionar ao ecrã principal*.
 - **iPhone (Safari):** Partilhar → *Adicionar ao ecrã principal*.
 
-Notas por partilhar o domínio com a outra PWA: o service worker só apaga caches `quickstop-*`,
-e os dados usam a chave `quickstop.v1` no localStorage.
+Organização do repositório: raiz = página inicial com links, `outsystems/` = app de preparação OutSystems,
+`quickstop/` = esta app. Os âmbitos (scope) são pastas irmãs, por isso uma app nunca abre dentro da outra.
+Como partilham o domínio: o service worker só apaga caches `quickstop-*` e os dados usam a chave `quickstop.v1`.
 
 ## Estrutura
 | Ficheiro | Função |
