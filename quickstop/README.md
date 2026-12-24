@@ -1,4 +1,4 @@
-﻿# Quick Stop — Marcador de pontos (PWA)
+# Quick Stop — Marcador de pontos (PWA)
 
 App instalável no telemóvel para registar as pontuações do Quick Stop.
 Funciona offline; os dados ficam guardados no próprio dispositivo.
@@ -25,10 +25,10 @@ python -m http.server 8137
 (Não funciona a abrir o `index.html` diretamente — os módulos JS e o service worker precisam de http.)
 
 ## Publicação (GitHub Pages)
-A app é publicada na subpasta `quickstop/` do repositório público **outsystems-web-dev-estudo**
+A app é publicada na subpasta `quickstop/` do repositório público **apps** (github.com/DuarteBSilva/apps)
 (o mesmo da app de preparação OutSystems):
 
-**https://duartebsilva.github.io/outsystems-web-dev-estudo/quickstop/**
+**https://duartebsilva.github.io/apps/quickstop/**
 
 Para publicar uma atualização:
 1. Aumentar `CACHE` em `sw.js` (ex.: `quickstop-v1` → `quickstop-v2`) — sem isto os telemóveis continuam com a versão antiga.
